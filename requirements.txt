@@ -1,0 +1,7 @@
+requests
+google-cloud-translate==3.15.3
+python-dotenv
+streamlit
+pytesseract
+Pillow
+googletrans==4.0.0rc1
